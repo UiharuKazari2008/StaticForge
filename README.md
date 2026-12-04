@@ -7,4 +7,4 @@ Dieses Repository ist stillgelegt. Die Entwicklung findet woanders statt.
 *Nothing left to see here.*
 
 --- 
-<sub>— Sala, im Auftrag des Yozora Data Security and Privacy Enforcement Teams</sub> ```
+<sub>— Sala, im Auftrag des Yozora Data Security and Privacy Enforcement Teams</sub>
